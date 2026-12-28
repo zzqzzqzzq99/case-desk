@@ -1,0 +1,12 @@
+{$DOMAIN} {
+  encode zstd gzip
+
+  request_body {
+    max_size 30MB
+  }
+
+  reverse_proxy app:47821 {
+    health_uri /api/health
+    health_interval 30s
+  }
+}

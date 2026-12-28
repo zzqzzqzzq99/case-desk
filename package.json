@@ -1,0 +1,48 @@
+{
+  "name": "case-desk",
+  "description": "可按法务/律师工作习惯用 AI 快速二开的开源案件管理底座：支持权限脱敏、压缩包/扫描件 OCR 自动重命名归类、企业 AI 分析起草、S3 云存储与多套内网/云端部署方案",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "vue-tsc --noEmit && vite build",
+    "start": "tsx server/index.ts",
+    "dev": "vite --host 127.0.0.1",
+    "backup": "tsx tools/data.ts backup",
+    "restore": "tsx tools/data.ts restore",
+    "test": "tsx tests/acceptance.ts",
+    "account": "tsx tools/data.ts account",
+    "db:stop": "tsx tools/data.ts stop"
+  },
+  "dependencies": {
+    "vue": "^3.5.17",
+    "lucide-vue-next": "^0.525.0",
+    "express": "^5.1.0",
+    "pg": "^8.16.3",
+    "multer": "^2.0.2",
+    "zod": "^4.1.5",
+    "@napi-rs/canvas": "^0.1.80",
+    "pdfjs-dist": "^5.4.149",
+    "@e965/xlsx": "^0.20.3",
+    "sharp": "^0.34.3",
+    "tsx": "^4.20.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/express": "^5",
+    "@types/pg": "^8",
+    "@types/multer": "^2",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.4",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vue-tsc": "^3.0.6",
+    "playwright-core": "^1.55.0",
+    "pdf-lib": "^1.17.1",
+    "docx": "^9.5.1"
+  },
+  "optionalDependencies": {
+    "@embedded-postgres/windows-x64": "17.12.0-beta.19",
+    "node-win-x64": "24.24.0"
+  }
+}

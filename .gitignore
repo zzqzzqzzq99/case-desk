@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.local/
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.log
+*.zip
+*.png
+backups/
+AGENTS.md
